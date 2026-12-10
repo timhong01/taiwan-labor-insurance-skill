@@ -1,0 +1,14 @@
+# 公司私人資料：不能上傳
+**/references/company.md
+
+# 繳款單、名單、匯出資料
+*.pdf
+*.csv
+*.xlsx
+*.skill
+*.zip
+
+# 系統檔
+.DS_Store
+Thumbs.db
+desktop.ini
