@@ -1,3 +1,10 @@
+> [!CAUTION]
+> **嚴正聲明：本專案不是政府官方工具。**
+> 這是**私人社群分享**的開源專案，跟**勞動部勞工保險局**、**衛生福利部中央健康保險署**及任何政府機關都**沒有任何關係**，未經任何政府機關授權、委託或背書。
+> 勞保、勞退相關的正式資訊、申辦與繳費，**一律以官方網站及官方公告為準**。勞保局網站：https://www.bli.gov.tw
+>
+> **Disclaimer: This is NOT an official government tool.** It is a private, community-shared open-source project, not affiliated with, authorized, or endorsed by the Bureau of Labor Insurance, the National Health Insurance Administration, or any government agency of Taiwan.
+
 # 勞保局 AI 小幫手：讓 AI 幫公司查勞保欠費、補印繳款單、辦退保
 
 一份給 AI 助理用的 **Agent Skill（SKILL.md）**。讓 Claude、Codex、Gemini 等 AI 幫公司在**勞動部勞工保險局「e 化服務系統」**處理**勞保、就保、職保、勞退**的日常事務：
@@ -11,8 +18,6 @@
 適合**小公司老闆、人資（HR）、會計、行政**，以及幫客戶處理勞健保的記帳士和事務所。
 
 ![勞保局 e 化服務系統首頁](docs/images/bli-edesk-home.png)
-
-> ⚠️ 本專案跟勞動部勞工保險局、衛生福利部中央健康保險署**沒有任何關係**，不是官方工具。詳見〈免責聲明〉。
 
 ---
 
@@ -120,3 +125,12 @@ skill 本身只是一份說明文件，沒有程式，也不會連到勞保局�
 ## English
 
 **Taiwan Labor Insurance Agent Skill.** An [Agent Skill](https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation) (`SKILL.md`) that lets AI assistants such as Claude, Codex, and Gemini help employers in Taiwan with the Bureau of Labor Insurance (BLI, 勞保局) e-service portal. It checks unpaid labor insurance and labor pension contributions with late fees, reprints payment bills, looks up payment records and the insured-employee roster, and helps file employee withdrawals. The user does the login, the captchas, and the final submission. The skill itself is written in Traditional Chinese. MIT licensed.
+
+---
+
+> [!CAUTION]
+> **再次嚴正聲明：本專案不是政府官方工具。**
+> 這是**私人社群分享**的開源專案，跟**勞動部勞工保險局**、**衛生福利部中央健康保險署**及任何政府機關都**沒有任何關係**，未經任何政府機關授權、委託或背書。內容僅供參考，不構成法律、會計或稅務建議。
+> 所有正式資訊、申辦與繳費，**一律以官方網站及官方公告為準**。使用本專案造成的任何損失，作者與貢獻者不負任何責任。
+>
+> **Disclaimer: This is NOT an official government tool.** It is a private, community-shared open-source project, not affiliated with, authorized, or endorsed by the Bureau of Labor Insurance, the National Health Insurance Administration, or any government agency of Taiwan. Always rely on official sources. Use at your own risk.
